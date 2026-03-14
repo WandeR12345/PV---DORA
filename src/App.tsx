@@ -370,7 +370,7 @@ export default function App() {
       </section>
 
       {/* Bloco: Cutucando a Dor e Apresentando a Solução */}
-      <section className="py-16 px-4 relative overflow-hidden bg-white">
+      <section className="pt-16 pb-1 px-4 relative overflow-hidden bg-white">
         <div className="max-w-6xl mx-auto relative z-10">
           <div className="grid lg:grid-cols-12 gap-16 items-start">
             <motion.div
@@ -412,7 +412,7 @@ export default function App() {
       </section>
 
       {/* Bloco: Exclusividade */}
-      <section className="py-16 px-4 bg-slate-900 text-white rounded-[2.5rem] sm:rounded-[4rem] mx-2 sm:mx-4 shadow-2xl overflow-hidden relative">
+      <section className="pt-1 pb-16 px-4 bg-slate-900 text-white rounded-[2.5rem] sm:rounded-[4rem] mx-2 sm:mx-4 shadow-2xl overflow-hidden relative">
         <div className="max-w-5xl mx-auto text-center relative z-10">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -641,7 +641,7 @@ export default function App() {
 
             {/* Plano Premium */}
             <div className="bg-white p-12 rounded-[3rem] text-slate-900 flex flex-col relative shadow-2xl scale-105">
-              <div className="absolute top-0 right-12 -translate-y-1/2 bg-brand-600 text-white px-6 py-2 rounded-full text-xs font-black uppercase tracking-widest">Mais Escolhido</div>
+              <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-brand-gradient text-white px-6 py-2 rounded-full text-xs font-black uppercase tracking-widest whitespace-nowrap">Mais Escolhido</div>
               <h3 className="text-2xl font-display font-bold mb-4">Plano Premium</h3>
               <div className="mb-8">
                 <span className="text-slate-400 line-through text-xl block">De R$ 149,90</span>
